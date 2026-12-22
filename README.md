@@ -327,3 +327,9 @@ xcodebuild -project TingDu.xcodeproj -scheme TingDu \
 - 如果是导入问题，请说明 TXT 的编码和大致内容格式
 
 如果你喜欢这个项目，欢迎点一个 Star。
+
+## 许可证
+
+本项目代码采用 **MIT License**，详见根目录 [LICENSE](LICENSE)。你可以自由使用、修改和分发本项目代码（包括用于商业项目或闭源项目），但需保留原始版权声明和许可声明。
+
+第三方模型、推理框架与依赖库的版权和许可归各自作者所有，不适用上述 MIT 许可；相关许可文本见对应目录，例如 `TingDu/Resources/Kokoro/LICENSE`、`LocalPackages/SherpaOnnx/LICENSE-sherpa-onnx.txt`。
