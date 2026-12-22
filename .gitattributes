@@ -1,0 +1,4 @@
+TingDu/Resources/Kokoro/model.onnx filter=lfs diff=lfs merge=lfs -text
+TingDu/Resources/Kokoro/voices.bin filter=lfs diff=lfs merge=lfs -text
+LocalPackages/SherpaOnnx/Frameworks/onnxruntime.xcframework/**/onnxruntime filter=lfs diff=lfs merge=lfs -text
+LocalPackages/SherpaOnnx/Frameworks/sherpa-onnx.xcframework/**/SherpaOnnxC filter=lfs diff=lfs merge=lfs -text

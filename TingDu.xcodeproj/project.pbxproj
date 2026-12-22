@@ -1,0 +1,693 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B6116E7800AABA5EFB2727 /* NovelParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73A9F04039AFE537AEECDD46 /* NovelParserTests.swift */; };
+		049DFC239AA873A288B65B51 /* Kokoro in Resources */ = {isa = PBXBuildFile; fileRef = 4CC9A21435B4D31C4AA9BF47 /* Kokoro */; };
+		0F6854059D4DDB82C6FDB477 /* ReaderModelInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E882680D6E9317BA2D4930 /* ReaderModelInteractionTests.swift */; };
+		10DD830DFE968FD9486E4597 /* BookshelfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 132D0867B66B01623800277E /* BookshelfView.swift */; };
+		2A4530A82CBEBA1C2BD891E1 /* NovelParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C7D61EEF97FBCDA78C253F /* NovelParser.swift */; };
+		2CA5D679F82C8EB0AF3CC206 /* QRCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2987C69B049C0143F0BCCDC /* QRCodeView.swift */; };
+		3B4A326EC5AE9F876C40CE78 /* TingDuApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A5B73E035B5711F2548882 /* TingDuApp.swift */; };
+		3D89E2287B0D9948892BA542 /* SpeechVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF92A635BEFC8F414010F468 /* SpeechVoice.swift */; };
+		40236BF68BF8D6B96F6543A9 /* ChapterListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB7B993BD397B7CE118E6A53 /* ChapterListView.swift */; };
+		62C93060BF7594DD87814EE6 /* LANAddress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BAE3DECE1CA956D8912FAB6 /* LANAddress.swift */; };
+		63BD5FE836DE025B4BFDA63D /* VoiceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0262102A94AA43314B844E7 /* VoiceSettingsView.swift */; };
+		658D2DC189613E89A983DA6C /* sherpa-onnx in Frameworks */ = {isa = PBXBuildFile; productRef = 0397801B569F7C637A86FDDF /* sherpa-onnx */; };
+		69BD8289CB5D80C8F531DF0F /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3C8605D5705479CD2F26B6 /* ReaderView.swift */; };
+		9F2962EF2591315CD5D35A3E /* ReaderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DFE8213F101B34A4EF6C7B /* ReaderModel.swift */; };
+		B065A51CDFCBA2BE66FB9C96 /* UploadSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 156E7E9ED3FFC289D0305215 /* UploadSheetView.swift */; };
+		B322D7B573453482BAB0784A /* ReadingFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 225B8376370E4D0E9D9640C9 /* ReadingFlowUITests.swift */; };
+		B3F000DFDFCDDF66CC87A2EC /* KokoroPlaybackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB2A7E9E7DAF10B92C8D471 /* KokoroPlaybackController.swift */; };
+		B8CF55730C45783894D7A11B /* TextCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E01CFE49218BE35915A021D /* TextCodec.swift */; };
+		B98BFDCF1E4359875A8DCA8E /* KokoroSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52FB4C8C3E7884C64608E241 /* KokoroSpeechEngine.swift */; };
+		BB628971D1EE491A49B8E650 /* BookStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1D15EEC5684F50C959FD062 /* BookStoreTests.swift */; };
+		BC9F11C69219B26B25F1BAFE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF2CE752758B0402125BEDA7 /* Assets.xcassets */; };
+		C86397AA161572D667299746 /* KokoroSpeechEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C38451704A461D675A9F140 /* KokoroSpeechEngineTests.swift */; };
+		C879D87349259BAC55CC6034 /* LANUploadModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3CAC39A53D843CF56436DC3 /* LANUploadModel.swift */; };
+		C946D34F95102A98CC5C460A /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639ECD47A035DEF88FFD99A2 /* Book.swift */; };
+		CC0C60BF78F222957F4F10FE /* LANHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB752249BE6FD4253A43E71 /* LANHTTPServer.swift */; };
+		D002B68CBBCCCD2E0DA56B09 /* BookStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3200FDACBA4C67F6FE0AF49B /* BookStore.swift */; };
+		ED619875C849A5D5A6755360 /* TextCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B55CDBE3C1674A6450E106B /* TextCodecTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C2F693D7FF6B718D98A22395 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3529E0A90AEE7F977A34F6BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EEF5EB70B0A85C0C7D73D6BC;
+			remoteInfo = TingDu;
+		};
+		CBC27546C09CA9805A173705 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3529E0A90AEE7F977A34F6BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EEF5EB70B0A85C0C7D73D6BC;
+			remoteInfo = TingDu;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		132D0867B66B01623800277E /* BookshelfView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookshelfView.swift; sourceTree = "<group>"; };
+		156E7E9ED3FFC289D0305215 /* UploadSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadSheetView.swift; sourceTree = "<group>"; };
+		17DFE8213F101B34A4EF6C7B /* ReaderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderModel.swift; sourceTree = "<group>"; };
+		225B8376370E4D0E9D9640C9 /* ReadingFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingFlowUITests.swift; sourceTree = "<group>"; };
+		23C7D61EEF97FBCDA78C253F /* NovelParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NovelParser.swift; sourceTree = "<group>"; };
+		2C3C8605D5705479CD2F26B6 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		3200FDACBA4C67F6FE0AF49B /* BookStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookStore.swift; sourceTree = "<group>"; };
+		33A5B73E035B5711F2548882 /* TingDuApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TingDuApp.swift; sourceTree = "<group>"; };
+		4B55CDBE3C1674A6450E106B /* TextCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextCodecTests.swift; sourceTree = "<group>"; };
+		4CC9A21435B4D31C4AA9BF47 /* Kokoro */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Kokoro; path = TingDu/Resources/Kokoro; sourceTree = SOURCE_ROOT; };
+		52FB4C8C3E7884C64608E241 /* KokoroSpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokoroSpeechEngine.swift; sourceTree = "<group>"; };
+		639ECD47A035DEF88FFD99A2 /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		6BAE3DECE1CA956D8912FAB6 /* LANAddress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANAddress.swift; sourceTree = "<group>"; };
+		6EB2A7E9E7DAF10B92C8D471 /* KokoroPlaybackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokoroPlaybackController.swift; sourceTree = "<group>"; };
+		73A9F04039AFE537AEECDD46 /* NovelParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NovelParserTests.swift; sourceTree = "<group>"; };
+		7C38451704A461D675A9F140 /* KokoroSpeechEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokoroSpeechEngineTests.swift; sourceTree = "<group>"; };
+		8A8A8188A05ACFF6B6F7A383 /* TingDuUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TingDuUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FB752249BE6FD4253A43E71 /* LANHTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANHTTPServer.swift; sourceTree = "<group>"; };
+		9E01CFE49218BE35915A021D /* TextCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextCodec.swift; sourceTree = "<group>"; };
+		A3CAC39A53D843CF56436DC3 /* LANUploadModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANUploadModel.swift; sourceTree = "<group>"; };
+		AB7B993BD397B7CE118E6A53 /* ChapterListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChapterListView.swift; sourceTree = "<group>"; };
+		AFBC2D2031895CEB8221C13C /* SherpaOnnx */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SherpaOnnx; path = LocalPackages/SherpaOnnx; sourceTree = SOURCE_ROOT; };
+		B84F78713FEEA6B452ADF96D /* TingDu.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TingDu.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF2CE752758B0402125BEDA7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D1D15EEC5684F50C959FD062 /* BookStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookStoreTests.swift; sourceTree = "<group>"; };
+		D8E882680D6E9317BA2D4930 /* ReaderModelInteractionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderModelInteractionTests.swift; sourceTree = "<group>"; };
+		DF1CD4A77B73113AA520D267 /* TingDuTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TingDuTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0262102A94AA43314B844E7 /* VoiceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSettingsView.swift; sourceTree = "<group>"; };
+		F2987C69B049C0143F0BCCDC /* QRCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeView.swift; sourceTree = "<group>"; };
+		FF92A635BEFC8F414010F468 /* SpeechVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechVoice.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A435027BFE6B4E086F01E515 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				658D2DC189613E89A983DA6C /* sherpa-onnx in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18137F1DD2CFBBBC3C07B890 /* TingDuTests */ = {
+			isa = PBXGroup;
+			children = (
+				D1D15EEC5684F50C959FD062 /* BookStoreTests.swift */,
+				7C38451704A461D675A9F140 /* KokoroSpeechEngineTests.swift */,
+				73A9F04039AFE537AEECDD46 /* NovelParserTests.swift */,
+				D8E882680D6E9317BA2D4930 /* ReaderModelInteractionTests.swift */,
+				4B55CDBE3C1674A6450E106B /* TextCodecTests.swift */,
+			);
+			path = TingDuTests;
+			sourceTree = "<group>";
+		};
+		3720312EE6EEB948FAA67823 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				132D0867B66B01623800277E /* BookshelfView.swift */,
+				AB7B993BD397B7CE118E6A53 /* ChapterListView.swift */,
+				F2987C69B049C0143F0BCCDC /* QRCodeView.swift */,
+				2C3C8605D5705479CD2F26B6 /* ReaderView.swift */,
+				156E7E9ED3FFC289D0305215 /* UploadSheetView.swift */,
+				E0262102A94AA43314B844E7 /* VoiceSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3DF236AD55FC165F69D9E586 /* TingDuUITests */ = {
+			isa = PBXGroup;
+			children = (
+				225B8376370E4D0E9D9640C9 /* ReadingFlowUITests.swift */,
+			);
+			path = TingDuUITests;
+			sourceTree = "<group>";
+		};
+		4A5F949AD1F21A7CB3064F7B = {
+			isa = PBXGroup;
+			children = (
+				A84FC5C6E275FCB9950632BC /* Packages */,
+				A4F0DFEB6FCBF8DBB1CB2544 /* TingDu */,
+				18137F1DD2CFBBBC3C07B890 /* TingDuTests */,
+				3DF236AD55FC165F69D9E586 /* TingDuUITests */,
+				AF5EEB7FAD507F7C5678F3E4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4F0DFEB6FCBF8DBB1CB2544 /* TingDu */ = {
+			isa = PBXGroup;
+			children = (
+				33A5B73E035B5711F2548882 /* TingDuApp.swift */,
+				F0349126D301C14DE5337D36 /* Models */,
+				D01D4A36182D23746B55C210 /* Resources */,
+				C972193C8FDB4F13401D11D0 /* Services */,
+				3720312EE6EEB948FAA67823 /* Views */,
+			);
+			path = TingDu;
+			sourceTree = "<group>";
+		};
+		A84FC5C6E275FCB9950632BC /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				AFBC2D2031895CEB8221C13C /* SherpaOnnx */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		AF5EEB7FAD507F7C5678F3E4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B84F78713FEEA6B452ADF96D /* TingDu.app */,
+				DF1CD4A77B73113AA520D267 /* TingDuTests.xctest */,
+				8A8A8188A05ACFF6B6F7A383 /* TingDuUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C972193C8FDB4F13401D11D0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3200FDACBA4C67F6FE0AF49B /* BookStore.swift */,
+				6EB2A7E9E7DAF10B92C8D471 /* KokoroPlaybackController.swift */,
+				52FB4C8C3E7884C64608E241 /* KokoroSpeechEngine.swift */,
+				6BAE3DECE1CA956D8912FAB6 /* LANAddress.swift */,
+				8FB752249BE6FD4253A43E71 /* LANHTTPServer.swift */,
+				A3CAC39A53D843CF56436DC3 /* LANUploadModel.swift */,
+				23C7D61EEF97FBCDA78C253F /* NovelParser.swift */,
+				17DFE8213F101B34A4EF6C7B /* ReaderModel.swift */,
+				9E01CFE49218BE35915A021D /* TextCodec.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D01D4A36182D23746B55C210 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BF2CE752758B0402125BEDA7 /* Assets.xcassets */,
+				4CC9A21435B4D31C4AA9BF47 /* Kokoro */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F0349126D301C14DE5337D36 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				639ECD47A035DEF88FFD99A2 /* Book.swift */,
+				FF92A635BEFC8F414010F468 /* SpeechVoice.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		284521202A4B297B07A3E9C3 /* TingDuUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22B538117E6C63C197B73DFD /* Build configuration list for PBXNativeTarget "TingDuUITests" */;
+			buildPhases = (
+				F71FBA299DE0C7C221C47CCB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3F98C908340E6483478E99D9 /* PBXTargetDependency */,
+			);
+			name = TingDuUITests;
+			packageProductDependencies = (
+			);
+			productName = TingDuUITests;
+			productReference = 8A8A8188A05ACFF6B6F7A383 /* TingDuUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8161113E88F5F71003A83009 /* TingDuTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C69E7B193896BC3BD70A5B68 /* Build configuration list for PBXNativeTarget "TingDuTests" */;
+			buildPhases = (
+				7E61EDD9A766FC6276B74523 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C6F295E8C427411C4E0F1D1 /* PBXTargetDependency */,
+			);
+			name = TingDuTests;
+			packageProductDependencies = (
+			);
+			productName = TingDuTests;
+			productReference = DF1CD4A77B73113AA520D267 /* TingDuTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EEF5EB70B0A85C0C7D73D6BC /* TingDu */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E9E5412857674210017330C /* Build configuration list for PBXNativeTarget "TingDu" */;
+			buildPhases = (
+				ECDFE20FCD79A8D2D489CB93 /* Sources */,
+				7B6C979C46A09FACAC4826ED /* Resources */,
+				A435027BFE6B4E086F01E515 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TingDu;
+			packageProductDependencies = (
+				0397801B569F7C637A86FDDF /* sherpa-onnx */,
+			);
+			productName = TingDu;
+			productReference = B84F78713FEEA6B452ADF96D /* TingDu.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3529E0A90AEE7F977A34F6BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					284521202A4B297B07A3E9C3 = {
+						DevelopmentTeam = 4CKH87BDBQ;
+						ProvisioningStyle = Automatic;
+						TestTargetID = EEF5EB70B0A85C0C7D73D6BC;
+					};
+					8161113E88F5F71003A83009 = {
+						DevelopmentTeam = 4CKH87BDBQ;
+						ProvisioningStyle = Automatic;
+					};
+					EEF5EB70B0A85C0C7D73D6BC = {
+						DevelopmentTeam = 4CKH87BDBQ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 513B17BAEF90561E6BAB8C76 /* Build configuration list for PBXProject "TingDu" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 4A5F949AD1F21A7CB3064F7B;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0BE99DFAEEDA6F4E394E77E0 /* XCLocalSwiftPackageReference "LocalPackages/SherpaOnnx" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF5EEB7FAD507F7C5678F3E4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EEF5EB70B0A85C0C7D73D6BC /* TingDu */,
+				8161113E88F5F71003A83009 /* TingDuTests */,
+				284521202A4B297B07A3E9C3 /* TingDuUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7B6C979C46A09FACAC4826ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC9F11C69219B26B25F1BAFE /* Assets.xcassets in Resources */,
+				049DFC239AA873A288B65B51 /* Kokoro in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7E61EDD9A766FC6276B74523 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB628971D1EE491A49B8E650 /* BookStoreTests.swift in Sources */,
+				C86397AA161572D667299746 /* KokoroSpeechEngineTests.swift in Sources */,
+				00B6116E7800AABA5EFB2727 /* NovelParserTests.swift in Sources */,
+				0F6854059D4DDB82C6FDB477 /* ReaderModelInteractionTests.swift in Sources */,
+				ED619875C849A5D5A6755360 /* TextCodecTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECDFE20FCD79A8D2D489CB93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C946D34F95102A98CC5C460A /* Book.swift in Sources */,
+				D002B68CBBCCCD2E0DA56B09 /* BookStore.swift in Sources */,
+				10DD830DFE968FD9486E4597 /* BookshelfView.swift in Sources */,
+				40236BF68BF8D6B96F6543A9 /* ChapterListView.swift in Sources */,
+				B3F000DFDFCDDF66CC87A2EC /* KokoroPlaybackController.swift in Sources */,
+				B98BFDCF1E4359875A8DCA8E /* KokoroSpeechEngine.swift in Sources */,
+				62C93060BF7594DD87814EE6 /* LANAddress.swift in Sources */,
+				CC0C60BF78F222957F4F10FE /* LANHTTPServer.swift in Sources */,
+				C879D87349259BAC55CC6034 /* LANUploadModel.swift in Sources */,
+				2A4530A82CBEBA1C2BD891E1 /* NovelParser.swift in Sources */,
+				2CA5D679F82C8EB0AF3CC206 /* QRCodeView.swift in Sources */,
+				9F2962EF2591315CD5D35A3E /* ReaderModel.swift in Sources */,
+				69BD8289CB5D80C8F531DF0F /* ReaderView.swift in Sources */,
+				3D89E2287B0D9948892BA542 /* SpeechVoice.swift in Sources */,
+				B8CF55730C45783894D7A11B /* TextCodec.swift in Sources */,
+				3B4A326EC5AE9F876C40CE78 /* TingDuApp.swift in Sources */,
+				B065A51CDFCBA2BE66FB9C96 /* UploadSheetView.swift in Sources */,
+				63BD5FE836DE025B4BFDA63D /* VoiceSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F71FBA299DE0C7C221C47CCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B322D7B573453482BAB0784A /* ReadingFlowUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3F98C908340E6483478E99D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EEF5EB70B0A85C0C7D73D6BC /* TingDu */;
+			targetProxy = C2F693D7FF6B718D98A22395 /* PBXContainerItemProxy */;
+		};
+		7C6F295E8C427411C4E0F1D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EEF5EB70B0A85C0C7D73D6BC /* TingDu */;
+			targetProxy = CBC27546C09CA9805A173705 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0BCCCC5FBD0034A03FAA8865 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TingDu/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader;
+				PRODUCT_NAME = TingDu;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1581007BBD5AF6B5B3813B09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TingDu;
+			};
+			name = Release;
+		};
+		75706D18A499C3017923FD77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4CKH87BDBQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		84B33D210240A038304C23CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TingDu/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader;
+				PRODUCT_NAME = TingDu;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B264699E202409B8BCFA01E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4CKH87BDBQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B62AF99023D9113003B6FDB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TingDu;
+			};
+			name = Debug;
+		};
+		BD064D43F131493090CD67DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TingDu.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TingDu";
+			};
+			name = Release;
+		};
+		CDD7736EFB12DB8AC0A20A8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhaolong.reader.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TingDu.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TingDu";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22B538117E6C63C197B73DFD /* Build configuration list for PBXNativeTarget "TingDuUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B62AF99023D9113003B6FDB2 /* Debug */,
+				1581007BBD5AF6B5B3813B09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2E9E5412857674210017330C /* Build configuration list for PBXNativeTarget "TingDu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BCCCC5FBD0034A03FAA8865 /* Debug */,
+				84B33D210240A038304C23CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		513B17BAEF90561E6BAB8C76 /* Build configuration list for PBXProject "TingDu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B264699E202409B8BCFA01E1 /* Debug */,
+				75706D18A499C3017923FD77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C69E7B193896BC3BD70A5B68 /* Build configuration list for PBXNativeTarget "TingDuTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDD7736EFB12DB8AC0A20A8F /* Debug */,
+				BD064D43F131493090CD67DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0BE99DFAEEDA6F4E394E77E0 /* XCLocalSwiftPackageReference "LocalPackages/SherpaOnnx" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LocalPackages/SherpaOnnx;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0397801B569F7C637A86FDDF /* sherpa-onnx */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = "sherpa-onnx";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3529E0A90AEE7F977A34F6BD /* Project object */;
+}
